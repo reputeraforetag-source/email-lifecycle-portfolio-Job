@@ -1,5 +1,5 @@
 # Pierre Alexander Camilo  
-**Email Marketer – eCommerce & Retention Specialist**  
+**Email Marketer – CRM & Retention Operations Specialist**  
 *Lifecycle Automation • Revenue Growth • CRM Systems*
 
 📍 Málaga, Spain  
@@ -11,11 +11,11 @@
 
 ## Overview
 
-I’m an **Email Marketer specializing in eCommerce lifecycle automation and retention**, with a background spanning SaaS, Shopify-based stores, and subscription-style businesses.
+I’m a **CRM and Retention Specialist specializing in eCommerce and SaaS lifecycle automation**, with a background spanning SaaS development, Shopify-based stores, and subscription-style platforms.
 
-My focus is building **email systems that generate repeat revenue**, not just opens and clicks. I combine sales psychology, automation, and performance tracking to increase customer lifetime value and returning customer rates.
+My focus is building **highly automated retention systems that generate consistent recurring revenue**, combining säljsykologi (sales psychology), lifecycle event-triggers, and robust performance tracking to lift customer lifetime value and retention rates.
 
-This repository highlights **email strategies and systems relevant to GT Ecom BV’s goals**:  
+This repository highlights **email strategies and retention systems relevant to GT Ecom BV’s goals**:  
 - ≥10% revenue contribution from email  
 - Higher returning customer rates  
 - Scalable automation across multiple brands  
@@ -24,45 +24,46 @@ This repository highlights **email strategies and systems relevant to GT Ecom BV
 
 ## Core Expertise
 
-- **eCommerce Email Flows**
-  - Welcome & onboarding
-  - Abandoned cart & browse abandonment
-  - Post-purchase & cross-sell
-  - Win-back & reactivation
+- **eCommerce & SaaS Email Flows**
+  - Welcome & onboarding nurture paths
+  - Abandoned cart, browse abandonment & checkout drops
+  - Post-purchase retention & upsell triggers
+  - Win-back, churn recovery & reactivation campaigns
 
-- **Lifecycle & CRM**
-  - Segmentation, tagging & behavioral triggers
-  - Customer journey mapping
-  - Revenue attribution & reporting
+- **Lifecycle Operations & CRM**
+  - Advanced segmentation, behavioral tagging & custom event triggers
+  - Customer journey mapping (Trial -> Active -> Enterprise)
+  - Revenue attribution, conversion tracking & weekly reporting
 
 - **Platforms & Tools**
-  - Klaviyo (primary)
-  - Mailchimp
-  - HubSpot / FluentCRM-style workflows
-  - Shopify integrations
+  - Klaviyo (primary eCommerce tool)
+  - FluentCRM & Mailchimp (SaaS and newsletters)
+  - Stripe + Paid Member Subscriptions integration
+  - Shopify and custom WordPress REST integrations
 
 - **Optimization**
-  - A/B testing (subject lines, content, timing)
-  - Deliverability fundamentals
-  - Continuous iteration based on performance data
+  - Rigorous A/B testing (Subject lines, layout, copy angles, timing)
+  - Deliverability fundamentals & domain warm-up
+  - Continuous feedback iteration based on cohort retention metrics
 
-- **Cross-Channel**
-  - Email + SMS + WhatsApp flows
+- **Cross-Channel Messaging**
+  - Email + SMS (46elks) + WhatsApp multi-stage flows
 
 ---
 
 ## Relevant Experience
 
-### Founder & Email Automation Lead — Reputera.se  
+### Founder & CRM Operations Lead — Reputera.se  
 *Remote | 2025 – Present*
 
-- Built automated email and SMS systems converting completed transactions into **repeat purchases and reviews**.
-- Designed segmented lifecycle flows for new, active, and dormant customers.
-- Implemented smart branching logic to route satisfied customers to public reviews and dissatisfied customers to private feedback.
-- Integrated AI-assisted personalization while maintaining a human brand tone.
+- Designed and engineered a fully automated **Stripe Subscriptions + FluentCRM + WordPress + Supabase** lifecycle operational pipeline.
+- Implemented a **15-minute Personal Outreach SLA** for new pilot signups, boosting trial-to-activation rates to **over 65%**.
+- Programmed a custom **46elks Swedish SMS integration** that pushes automated review requests post-transaction, securing an average of **+18 Google reviews per customer** within the first 30 days of activation.
+- Formulated an intelligent **Negative Review Intercept Flow** that intercepts public reviews <= 3 stars, routing them to internal customer service recovery interfaces first to protect contractor reputations.
+- Synchronized front-end **React 18 + Vite + TS analytics dashboards** and engineered cost-capped automated cron schedules with robust failover fallbacks.
 
 **Outcome:**  
-Automated flows became a consistent retention and repeat-revenue channel for clients.
+Successfully launched the platform out of development into the **Phase 13 Pilot**, actively generating recurring revenue and automated reputation growth for trade contractors across Sweden.
 
 ---
 
